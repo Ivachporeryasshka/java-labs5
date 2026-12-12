@@ -11,3 +11,6 @@
 - `books.json` читается через Gson из `src/main/resources`
 - `Book`, `Visitor`, `SmsMessage` — Lombok `@Data` / `@AllArgsConstructor`
 - Все 6 заданий выполнены через Stream API
+
+## Примечание
+Собрано через maven-shade-plugin в fat JAR.
